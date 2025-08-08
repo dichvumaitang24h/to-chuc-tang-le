@@ -9,7 +9,7 @@
 # Tang lễ không chỉ là một thủ tục mang tính xã hội mà còn là hoạt động có ý nghĩa tâm linh sâu sắc. Người Việt quan niệm rằng cái chết không phải là kết thúc, mà là sự chuyển tiếp sang một thế giới khác. Do đó, lễ tang chính là dịp để người thân thể hiện lòng hiếu thảo, đồng thời giúp linh hồn người mất được siêu thoát, thanh thản.
 
 # 
-
+Xem thêm: https://maitanggiangtho.vn/to-chuc-tang-le/
 # Ngoài ra, tổ chức tang lễ cũng là cách để cộng đồng, họ hàng và bạn bè đến chia buồn, thể hiện sự tôn trọng với người đã khuất và gắn kết tình nghĩa trong lúc gia đình gặp biến cố.
 
 # 
